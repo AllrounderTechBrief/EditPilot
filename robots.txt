@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vaultstudio.thestreamic.in/sitemap.xml
