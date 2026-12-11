@@ -294,8 +294,14 @@
     ev.preventDefault();
     const v=e.value.trim();
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Please enter a valid email address.';e.focus();return;}
-    m.textContent='Opening your email app – press Send to join.';
-    location.href='mailto:vaultstudio@thestreamic.in?subject='+encodeURIComponent('Vault Studio early access')+'&body='+encodeURIComponent('Please add me to early access: '+v);
+    const b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+    fetch('https://formsubmit.co/ajax/thestreamic@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({email:v,_subject:'Vault Studio early access: '+v,_replyto:v,_template:'table',_captcha:'false',source:location.href})})
+    .then(r=>r.json()).then(d=>{
+      if(d.success==='true'||d.success===true){m.textContent='Thanks! You\'re on the early-access list – we\'ll email you soon.';f.reset();}
+      else throw 0;
+    }).catch(()=>{m.innerHTML='Could not send right now – please email <a style="color:#fff" href="mailto:vaultstudio@thestreamic.in">vaultstudio@thestreamic.in</a>.';})
+    .finally(()=>{b.disabled=false;});
   });
 }
 </script>
