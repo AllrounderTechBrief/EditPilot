@@ -270,12 +270,12 @@
 <section class="band early" id="early"><div class="wrap">
   <h2>Be first in line</h2>
   <p>Get Vault Studio free during early access, and be the first to hear about new features.</p>
-  <form id="ea" action="https://formsubmit.co/thestreamic@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="Vault Studio early access">
-    <input type="hidden" name="_next" value="https://vaultstudio.thestreamic.in/?joined=1#early">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_template" value="table">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <form id="ea" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="f2a8d95f-d55c-47f3-96ab-90eba7817348">
+    <input type="hidden" name="subject" value="Vault Studio early access">
+    <input type="hidden" name="from_name" value="Vault Studio website">
+    <input type="hidden" name="redirect" value="https://vaultstudio.thestreamic.in/?joined=1#early">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
     <label for="em" class="small" style="position:absolute;left:-9999px">Email address</label>
     <input id="em" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
     <button class="btn" type="submit">Join early access</button>
@@ -293,8 +293,25 @@
 </div></footer>
 
 <script>
-if(new URLSearchParams(location.search).has('joined'))document.getElementById('msg').textContent="Thanks! You're on the early-access list – we'll email you soon.";
-document.getElementById('ea').addEventListener('submit',()=>{document.getElementById('msg').textContent='Sending…';});
+{
+  const f=document.getElementById('ea'),m=document.getElementById('msg'),e=document.getElementById('em');
+  if(new URLSearchParams(location.search).has('joined'))m.textContent="Thanks! You're on the early-access list – we'll email you soon.";
+  f.addEventListener('submit',async ev=>{
+    ev.preventDefault();
+    const v=e.value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Please enter a valid email address.';e.focus();return;}
+    const b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+    const d=Object.fromEntries(new FormData(f));delete d.redirect;d.replyto=v;
+    const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),15000);
+    try{
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d),signal:ctl.signal});
+      const j=await r.json();
+      if(j.success){m.textContent="Thanks! You're on the early-access list – we'll email you soon.";f.reset();}
+      else throw 0;
+    }catch(_){m.innerHTML='Could not send right now – please email <a style="color:#fff" href="mailto:vaultstudio@thestreamic.in">vaultstudio@thestreamic.in</a>.';}
+    finally{clearTimeout(t);b.disabled=false;}
+  });
+}
 </script>
 </body>
 </html>
