@@ -270,9 +270,14 @@
 <section class="band early" id="early"><div class="wrap">
   <h2>Be first in line</h2>
   <p>Get Vault Studio free during early access, and be the first to hear about new features.</p>
-  <form id="ea" novalidate>
+  <form id="ea" action="https://formsubmit.co/thestreamic@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Vault Studio early access">
+    <input type="hidden" name="_next" value="https://vaultstudio.thestreamic.in/?joined=1#early">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <label for="em" class="small" style="position:absolute;left:-9999px">Email address</label>
-    <input id="em" type="email" placeholder="you@example.com" autocomplete="email" required>
+    <input id="em" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
     <button class="btn" type="submit">Join early access</button>
   </form>
   <p id="msg" role="status"></p>
@@ -288,22 +293,8 @@
 </div></footer>
 
 <script>
-{
-  const f=document.getElementById('ea'),m=document.getElementById('msg'),e=document.getElementById('em');
-  f.addEventListener('submit',ev=>{
-    ev.preventDefault();
-    const v=e.value.trim();
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Please enter a valid email address.';e.focus();return;}
-    const b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
-    fetch('https://formsubmit.co/ajax/thestreamic@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({email:v,_subject:'Vault Studio early access: '+v,_replyto:v,_template:'table',_captcha:'false',source:location.href})})
-    .then(r=>r.json()).then(d=>{
-      if(d.success==='true'||d.success===true){m.textContent='Thanks! You\'re on the early-access list – we\'ll email you soon.';f.reset();}
-      else throw 0;
-    }).catch(()=>{m.innerHTML='Could not send right now – please email <a style="color:#fff" href="mailto:vaultstudio@thestreamic.in">vaultstudio@thestreamic.in</a>.';})
-    .finally(()=>{b.disabled=false;});
-  });
-}
+if(new URLSearchParams(location.search).has('joined'))document.getElementById('msg').textContent="Thanks! You're on the early-access list – we'll email you soon.";
+document.getElementById('ea').addEventListener('submit',()=>{document.getElementById('msg').textContent='Sending…';});
 </script>
 </body>
 </html>
