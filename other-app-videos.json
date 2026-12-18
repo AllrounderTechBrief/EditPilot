@@ -1,0 +1,69 @@
+{
+ "about": "Videos of JP's other apps for the weekly social autopilot. Post only entries with approved = true. Vault Studio's tutorial has its own task and is not listed here.",
+ "videos": [
+  {
+   "id": "vista-remove-background",
+   "app": "Vista Image Studio",
+   "approved": true,
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/TheTechbrief-V2/main/marketing/reels/videos/vista-reel-remove-background-9x16.mp4",
+   "seconds": 9,
+   "lang": "en",
+   "sound": "none",
+   "link": "vistaimagestudio.thestreamic.in",
+   "facts": [
+    "removes a photo background with one click",
+    "works in the browser",
+    "no account needed",
+    "real screen recording of the app"
+   ],
+   "youtube_tags": [
+    "remove background",
+    "photo editor",
+    "background remover",
+    "online photo editor",
+    "vista image studio"
+   ],
+   "titles": [
+    "Remove a Photo Background in One Click #Shorts",
+    "Messy Photo Background? Watch This #Shorts",
+    "Cut Out a Photo in Your Browser #Shorts"
+   ],
+   "tiktok_titles": [
+    "Messy background? Gone in one click",
+    "Cut out a photo in your browser"
+   ],
+   "captions": [
+    "Messy photo background? Open the photo in Vista Image Studio, click Remove Background, done.\n\nRuns in your browser, no account needed 👉 vistaimagestudio.thestreamic.in\nReal screen recording.\n\n#Shorts #PhotoEditing #RemoveBackground #PhotoEditor"
+   ],
+   "bluesky": [
+    "Messy photo background? One click in Vista Image Studio and it is gone. Runs in your browser, no account needed.\nvistaimagestudio.thestreamic.in\n#PhotoEditing"
+   ],
+   "linkedin": [
+    "Cutting a person or product out of a photo often means opening a heavy program for a small job.\n\nIn Vista Image Studio, a photo editor I am building, it is one click: open the photo, choose Remove Background, done. It runs in the browser and needs no account.\n\nThe nine-second video is a real screen recording.\n\nvistaimagestudio.thestreamic.in\n\n#PhotoEditing #ContentCreation #WebApps"
+   ]
+  },
+  {
+   "id": "vista-collage",
+   "app": "Vista Image Studio",
+   "approved": false,
+   "waiting_for": "JP must confirm he may use the family and portrait photos shown (a baby is visible)",
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/TheTechbrief-V2/main/marketing/reels/videos/vista-reel-collage-9x16.mp4",
+   "seconds": 13,
+   "lang": "en",
+   "sound": "none",
+   "link": "vistaimagestudio.thestreamic.in",
+   "facts": [
+    "collage layouts, drag and drop photos",
+    "works in the browser",
+    "no account needed",
+    "real screen recording of the app"
+   ],
+   "titles": [
+    "Make a Photo Collage in Seconds #Shorts"
+   ],
+   "captions": [
+    "Pick a layout, drag in your photos, collage done.\n\nRuns in your browser, no account needed 👉 vistaimagestudio.thestreamic.in\n\n#Shorts #PhotoCollage #PhotoEditing"
+   ]
+  }
+ ]
+}
