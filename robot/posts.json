@@ -340,5 +340,39 @@
    "iPhone full? Media Vault copies photos and videos to your own drive and checks every copy.\nEarly access (Windows): vaultstudio.thestreamic.in/media-vault\n#PhotoBackup"
   ],
   "linkedin": []
+ },
+ {
+  "id": "media-vault-how-en",
+  "app": "Media Vault",
+  "kind": "video",
+  "lang": "en",
+  "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/media-vault-how-it-works-en-9x16.mp4",
+  "ai": false,
+  "titles": [
+   "How to Copy All iPhone Photos to Your PC in 3 Steps #Shorts",
+   "iPhone Storage Full? Copy Everything to a Drive #Shorts"
+  ],
+  "captions": [
+   "Phone full? Copy your iPhone photos and videos to your own drive in 3 steps: plug in, choose where, start.\n\nMedia Vault for Windows is in testing. Join early access 👉 vaultstudio.thestreamic.in/media-vault\nReal screen recording, private photos blurred. Voice: AI\n\n#iPhone #PhotoBackup #PhoneStorage #WindowsTips #MediaVault"
+  ],
+  "short": [
+   "iPhone full? Plug in, choose a drive, start: how Media Vault copies photos and videos to your own drive and checks every copy.\nEarly access (Windows): vaultstudio.thestreamic.in/media-vault\n(AI voice) #PhotoBackup"
+  ]
+ },
+ {
+  "id": "media-vault-how-hi",
+  "app": "Media Vault",
+  "kind": "video",
+  "lang": "hi",
+  "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/media-vault-how-it-works-hi-9x16.mp4",
+  "ai": false,
+  "titles": [
+   "iPhone Ki Photo PC Mein Kaise Copy Kare | 3 कदम #Shorts",
+   "iPhone Storage Full? फ़ोटो ड्राइव में कॉपी करें #Shorts"
+  ],
+  "captions": [
+   "फ़ोन भर गया? iPhone की फ़ोटो और वीडियो अपनी ड्राइव में कॉपी करें, सिर्फ़ 3 कदम में: जोड़िए, जगह चुनिए, शुरू कीजिए।\nCopy iPhone photos to your PC, explained in Hindi.\n\nMedia Vault (Windows) अभी टेस्टिंग में है। Early access 👉 vaultstudio.thestreamic.in/media-vault\nReal screen recording, private photos blurred. Voice: AI\n\n#iPhone #Hindi #PhotoBackup #TechHindi #MediaVault"
+  ],
+  "short": []
  }
 ]
