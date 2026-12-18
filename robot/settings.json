@@ -1,0 +1,9 @@
+{
+ "paused": false,
+ "organization": "6b1bc2c5a04958034d6fe2e8",
+ "test_channels": [
+  {"id": "6b1bc8ed5ead0a865d931f3d", "name": "Prerak's tech World", "service": "youtube"},
+  {"id": "6b1d16915ead0a865da6b463", "name": "Prerak Mehta", "service": "linkedin"},
+  {"id": "test-instagram", "name": "Instagram (once connected)", "service": "instagram"}
+ ]
+}

@@ -1,0 +1,27 @@
+name: Social robot
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [media]
+    paths: ["robot/robot.py", "robot/posts.json", "robot/settings.json", ".github/workflows/social-robot.yml"]
+permissions:
+  contents: write
+concurrency: social-robot
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plan and post
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 robot/robot.py
+      - name: Remember what was posted
+        if: always()
+        run: |
+          git config user.name "Social robot"; git config user.email "thestreamic@gmail.com"
+          git add -A robot
+          git diff --cached --quiet || { git commit -m "Robot: posts planned"; git pull --rebase; git push; }
