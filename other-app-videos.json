@@ -43,6 +43,48 @@
    ]
   },
   {
+   "id": "vista-magic-eraser",
+   "app": "Vista Image Studio",
+   "approved": true,
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/vista-magic-eraser-9x16.mp4",
+   "seconds": 28,
+   "lang": "en",
+   "sound": "own music, no speech",
+   "link": "vistaimagestudio.thestreamic.in",
+   "facts": [
+    "removes people or objects from a photo: upload, pick Magic Eraser, mark what should go",
+    "works in the browser on a phone",
+    "free",
+    "one-tap AI enhance",
+    "real screen recording of the app"
+   ],
+   "youtube_tags": [
+    "remove object from photo",
+    "magic eraser",
+    "photo editor free",
+    "remove people from photo",
+    "vista image studio"
+   ],
+   "titles": [
+    "Remove People From a Photo, Free, in Your Browser #Shorts",
+    "Photo Se Object Kaise Hataye? Free Tool #Shorts",
+    "Erase Anything From a Photo in Seconds #Shorts"
+   ],
+   "tiktok_titles": [
+    "Remove anyone from your photo, free",
+    "Photo se object hatao, free"
+   ],
+   "captions": [
+    "Someone walked into your photo? Mark them with Magic Eraser and they are gone.\nफोटो से कोई भी चीज़ हटाइए, फ्री, मोबाइल ब्राउज़र में।\n\nTry it free 👉 vistaimagestudio.thestreamic.in\nReal screen recording.\n\n#Shorts #PhotoEditing #MagicEraser #PhotoEditor #Hindi"
+   ],
+   "bluesky": [
+    "Someone walked into your photo? Mark them with Magic Eraser in Vista Image Studio and they are gone. Free, in your browser.\nvistaimagestudio.thestreamic.in\n#PhotoEditing"
+   ],
+   "linkedin": [
+    "A good photo with one thing in it that should not be there: a stranger, a bin, a cable.\n\nIn Vista Image Studio, a photo editor I am building, you mark it with Magic Eraser and it is removed. It runs in the browser, also on a phone, and is free to try.\n\nThe 28-second video is a real screen recording, step by step.\n\nvistaimagestudio.thestreamic.in\n\n#PhotoEditing #ContentCreation #WebApps"
+   ]
+  },
+  {
    "id": "vista-collage",
    "app": "Vista Image Studio",
    "approved": false,
