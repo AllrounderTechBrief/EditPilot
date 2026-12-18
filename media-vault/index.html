@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media Vault: iPhone and Android photo backup for Windows</title>
+<meta name="description" content="Back up phone photos and videos to your Windows PC or drive. Every copy is checked and sorted by place and month. Works offline.">
+<link rel="canonical" href="https://vaultstudio.thestreamic.in/media-vault/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Media Vault: back up your phone, keep every trip organised">
+<meta property="og:description" content="Phone photos and videos to your Windows PC. Every copy is checked and sorted by place and month.">
+<meta property="og:url" content="https://vaultstudio.thestreamic.in/media-vault/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b1730">
+<link rel="icon" href="../img/mv-icon.png" type="image/png">
+<link rel="stylesheet" href="../css/site.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Media Vault", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "description": "Backs up phone photos and videos to a Windows PC or drive, checks every copy and sorts by place and month. Works offline.", "url": "https://vaultstudio.thestreamic.in/media-vault/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it need the internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Copying, checking and sorting run on your PC. Place names come from a list that is built into the app."}}, {"@type": "Question", "name": "Does a backup change anything on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. During a backup Media Vault only reads from the phone."}}, {"@type": "Question", "name": "Which phones work?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone over a USB cable; Apple's free “Apple Devices” app for Windows may be needed. Android support is built in and still being tested on real phones."}}, {"@type": "Question", "name": "Where are my files?", "acceptedAnswer": {"@type": "Answer", "text": "In normal folders on the drive you choose, in the original quality and with the original names. You can open them without Media Vault."}}, {"@type": "Question", "name": "What happens if I pull out the cable?", "acceptedAnswer": {"@type": "Answer", "text": "Plug the phone in again and start the backup. It skips what is already safe and goes on with the rest."}}, {"@type": "Question", "name": "When can I get it?", "acceptedAnswer": {"@type": "Answer", "text": "Media Vault is in testing. Join early access and we will email you when you can try it."}}]}]}
+</script>
+<style>
+:root{--mv:linear-gradient(120deg,#2563eb,#0ea5e9)}
+.mv .btn.primary,.top .btn.primary{background:var(--mv);box-shadow:0 8px 24px -10px #2563ebaa}
+.hero{background:radial-gradient(1100px 560px at 85% 0%,#1d4fb8 0%,transparent 62%),#0b1730;color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{color:#fff}.hero .lead{color:#cfdcf5}
+.name{display:flex;align-items:center;gap:12px;font:600 18px Sora,Inter,sans-serif;margin-bottom:18px}.name img{width:44px;height:44px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}.hero .btn:not(.primary){background:transparent;color:#fff;border-color:#3b568f}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid #2a3d66}
+figcaption{font-size:13.5px;color:var(--sub);margin-top:8px}.hero figcaption{color:#a9bbdc}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px;margin-top:26px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.f p{margin:0;color:var(--sub);font-size:15.5px}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}.ic svg{width:24px;height:24px;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:26px;align-items:start}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:18px}
+.steps li{counter-increment:s}.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mv);color:#fff;font-weight:600;margin-bottom:10px}.steps p{margin:0;color:var(--sub);font-size:15.5px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--sub)}
+.early{background:var(--mv);color:#fff}.early h2{color:#fff}.early form{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.early input[type=email]{flex:1 1 260px;max-width:380px;min-height:46px;border-radius:12px;border:0;padding:0 16px;font:inherit;color:#16131f;background:#fff}.early .btn{background:#0b1730;color:#fff;border:0}.early .small{color:#e6f0ff}.early a{color:#fff}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="mv">
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="../" aria-label="Vault Studio home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#c026d3"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><rect x="7" y="9" width="18" height="14" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M14 13.5v5l4.5-2.5z" fill="#fff"/></svg>
+    Vault Studio</a>
+  <nav class="nav" aria-label="Main"><a class="keep" href="../">Vault Studio</a><a class="keep" href="./" aria-current="page"><b>Media Vault</b></a><a href="../guides/">Guides</a><a class="btn primary" href="#early">Get early access</a></nav>
+</div></header>
+
+<section class="band hero"><div class="wrap">
+  <div>
+    <div class="name"><img src="../img/mv-icon.png" alt="" width="44" height="44">Media Vault</div>
+    <h1>Back up your phone. Keep every trip organised.</h1>
+    <p class="lead">Media Vault copies photos and videos from your phone to your Windows PC or a USB drive, checks every copy and sorts them by place and month.</p>
+    <div class="ctas"><a class="btn primary" href="#early">Get early access</a><a class="btn" href="#how">See how it works</a></div>
+  </div>
+  <figure><img src="../img/mv-home.webp" width="1400" height="704" alt="Media Vault home screen: 312 new pictures to back up, 89 percent already safe"><figcaption>Illustrative sample data</figcaption></figure>
+</div></section>
+
+<section class="band soft" id="features"><div class="wrap">
+  <h2>Your pictures, safe and easy to find</h2>
+  <div class="feat"><div class="f"><div class="ic" style="background:#e8eeff"><svg viewBox="0 0 24 24" stroke="#2563eb"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 7v7m-3-3l3 3 3-3"/></svg></div><h3>Copies the newest first</h3><p>Plug in the phone and choose everything, some dates or some places. Copying starts while the phone is still listing older pictures.</p></div><div class="f"><div class="ic" style="background:#e6f6ec"><svg viewBox="0 0 24 24" stroke="#15803d"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></div><h3>Checks every copy</h3><p>Each file is read back from the drive and compared with the original. Files you already have are skipped.</p></div><div class="f"><div class="ic" style="background:#fff3e6"><svg viewBox="0 0 24 24" stroke="#c2410c"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Sorts by place and month</h3><p>Folders like “Barcelona 2026 / June” are made from the location and date in your pictures, without the internet.</p></div><div class="f"><div class="ic" style="background:#efe9ff"><svg viewBox="0 0 24 24" stroke="#6d28d9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.4"/></svg></div><h3>Shows it all in one library</h3><p>Browse by month or place, search and filter, find duplicates, and copy pictures back to any folder.</p></div></div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Plug in and unlock</h3><p>Connect the phone with a USB cable and unlock it.</p></li>
+    <li><h3>Choose what and where</h3><p>Everything new, a date range or a place. Save to your PC or another drive.</p></li>
+    <li><h3>Watch it copy</h3><p>See the picture, speed and time left while every file is checked.</p></li>
+    <li><h3>Find it again</h3><p>Open your trips by place and month, or in normal Windows folders.</p></li>
+  </ol>
+  <div class="two">
+    <figure><img src="../img/mv-backup.webp" width="1400" height="704" loading="lazy" alt="A backup in progress: steps, percentage, speed and the pictures just copied"><figcaption>A running backup. Illustrative sample data</figcaption></figure>
+    <figure><img src="../img/mv-places.webp" width="1400" height="467" loading="lazy" alt="Picture cards for Dublin, Zürich, Barcelona, Paris and Lisbon"><figcaption>Places. Illustrative sample data</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band soft"><div class="wrap" style="max-width:820px">
+  <h2>Two apps, one trip</h2>
+  <p>Media Vault keeps all your photos and videos safe. <a href="../">Vault Studio</a> turns the videos into a vlog. They work separately, so you can use one or both.</p>
+  <h2 id="faq" style="margin-top:1.4em">Questions</h2>
+  <details><summary>Does it need the internet?</summary><p>No. Copying, checking and sorting run on your PC. Place names come from a list that is built into the app.</p></details><details><summary>Does a backup change anything on my phone?</summary><p>No. During a backup Media Vault only reads from the phone.</p></details><details><summary>Which phones work?</summary><p>iPhone over a USB cable; Apple's free “Apple Devices” app for Windows may be needed. Android support is built in and still being tested on real phones.</p></details><details><summary>Where are my files?</summary><p>In normal folders on the drive you choose, in the original quality and with the original names. You can open them without Media Vault.</p></details><details><summary>What happens if I pull out the cable?</summary><p>Plug the phone in again and start the backup. It skips what is already safe and goes on with the rest.</p></details><details><summary>When can I get it?</summary><p>Media Vault is in testing. Join early access and we will email you when you can try it.</p></details>
+</div></section>
+
+<section class="band early" id="early"><div class="wrap">
+  <h2>Try Media Vault early</h2>
+  <p>For Windows 10 and 11, 64-bit. Leave your email and we will write when you can test it.</p>
+  <form id="ea" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="f2a8d95f-d55c-47f3-96ab-90eba7817348">
+    <input type="hidden" name="subject" value="Media Vault early access">
+    <input type="hidden" name="from_name" value="Media Vault page">
+    <input type="hidden" name="redirect" value="https://vaultstudio.thestreamic.in/media-vault/?joined=1#early">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+    <label for="em" class="small" style="position:absolute;left:-9999px">Email address</label>
+    <input id="em" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+    <button class="btn" type="submit">Join early access</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <p class="small">See our <a href="../privacy.html">privacy policy</a>. Or email <b>vaultstudio@thestreamic.in</b></p>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div><a class="logo" href="../" style="color:#fff">Vault Studio</a><p class="small" style="color:#9d97bd">Automatic rough cuts of your phone videos, on Windows.</p></div>
+  <div><h3>Product</h3><a href="../#how">How it works</a><a href="../#features">Features</a><a href="../#pricing">Pricing</a><a href="../#faq">FAQ</a><a href="./">Media Vault: phone backup</a></div>
+  <div><h3>Guides</h3><a href="../guides/transfer-iphone-videos-to-windows-pc.html">iPhone videos to PC</a><a href="../guides/edit-travel-vlog-fast.html">Edit a travel vlog fast</a><a href="../guides/remove-um-uh-from-video.html">Remove umms from video</a></div>
+  <div><h3>Company</h3><a href="../privacy.html">Privacy</a><a href="mailto:vaultstudio@thestreamic.in">vaultstudio@thestreamic.in</a></div>
+  <p class="legal">© 2026 Vault Studio. iPhone is a trademark of Apple Inc. Android is a trademark of Google LLC. YouTube is a trademark of Google LLC. Vault Studio is not affiliated with or endorsed by these companies.</p>
+</div></footer>
+
+<script>
+{
+  const f=document.getElementById('ea'),m=document.getElementById('msg'),e=document.getElementById('em');
+  if(new URLSearchParams(location.search).has('joined'))m.textContent="Thanks! You're on the early-access list – we'll email you soon.";
+  f.addEventListener('submit',async ev=>{
+    ev.preventDefault();
+    const v=e.value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Please enter a valid email address.';e.focus();return;}
+    const b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
+    const d=Object.fromEntries(new FormData(f));delete d.redirect;d.replyto=v;
+    const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),15000);
+    try{
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d),signal:ctl.signal});
+      const j=await r.json();
+      if(j.success){m.textContent="Thanks! You're on the early-access list – we'll email you soon.";f.reset();}
+      else throw 0;
+    }catch(_){m.innerHTML='Could not send right now – please email <a style="color:#fff" href="mailto:vaultstudio@thestreamic.in">vaultstudio@thestreamic.in</a>.';}
+    finally{clearTimeout(t);b.disabled=false;}
+  });
+}
+</script>
+</body>
+</html>
