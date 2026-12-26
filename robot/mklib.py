@@ -3,7 +3,7 @@ import json
 V='https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/'
 M='https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/'
 LR='lazyreader.thestreamic.in'; VI='vistaimagestudio.thestreamic.in'
-FOOT=f'Free on Microsoft Store and in your browser 👉 {LR}\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\n'
+FOOT=f'Free on Microsoft Store and in your browser 👉 {LR}\nAndroid app: invite-only beta – email feedback@thestreamic.in with your Gmail to join.\n'
 VOICE='Narration: AI voice · App sound: real Lazy Reader recording\n\n'
 AIV='AI-generated video and AI voice\n\n'
 def lv(f,lang,hooks,titles,tags,short=None,ai=False):
